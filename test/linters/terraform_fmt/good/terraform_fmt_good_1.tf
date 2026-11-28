@@ -13,6 +13,7 @@ resource "aws_instance" "instanceWithVpc" {
   }
 
   tags = {
-    Name = "HelloWorld"
+    Name      = "HelloWorld"
+    yor_trace = "50f68fbb-eae0-4f5b-9642-192f710b05b9"
   }
 }

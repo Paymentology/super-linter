@@ -12,6 +12,9 @@ resource "aws_instance" "bad" {
     device_name = "name"
     encrypted   = true
   }
+  tags = {
+    yor_trace = "b11f768c-7405-480a-a799-c2bdaa5ed86d"
+  }
 }
 
 terraform {
