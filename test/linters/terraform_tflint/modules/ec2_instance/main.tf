@@ -11,6 +11,9 @@ resource "aws_instance" "good" {
   ebs_block_device {
     encrypted = true
   }
+  tags = {
+    yor_trace = "f762a879-df62-4671-85e5-773088f88fea"
+  }
 }
 
 terraform {
